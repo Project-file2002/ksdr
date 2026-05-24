@@ -1,0 +1,37 @@
+## Build output
+**/bin/
+**/obj/
+**/publish/
+
+## Visual Studio / Rider / VS Code user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+## .NET tooling
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Generated zip (build_deploy.bat output)
+KSDR_*.zip
+
+## Local debug / dev artifacts
+debug-*.log
+*.log
+logs/
+
+## OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
